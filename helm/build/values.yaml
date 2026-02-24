@@ -1,0 +1,19 @@
+app:
+  name: fpl-demo
+  namespace: fpl-demo-dev
+  cluster: .apps.cluster-qzskt.qzskt.sandbox3216.opentlc.com
+
+git:
+  branch: main
+  repo: https://github.com/rhdh-local-arun/fpl-demo
+  org: rhdh-local-arun
+  name: fpl-demo
+
+image:
+  registry: Quay
+  host: quay.io
+  organization: anattama
+  name: fpl-demo
+
+maven:
+  mirrorUrl: 'https://repo1.maven.org/maven2/'
